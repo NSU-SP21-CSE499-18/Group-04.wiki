@@ -9,7 +9,7 @@ Autism Spectrum Disorder (ASD) is a group of neurodevelopmental disorders. Child
 **Needed Features:**
 
 Some necessary features are as follows:
-* We will use furniture as a marker and need to set the associated sound of that object.
+* We will use scan furniture and need to set the associated sound of that object.
 * Also we will use tools which are used in the therapy.
 * The app will also provide options for premade models to pop up and act. 
 
