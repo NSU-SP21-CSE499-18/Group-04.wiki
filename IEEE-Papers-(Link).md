@@ -23,3 +23,6 @@ Google Doc link:
 https://docs.google.com/document/d/1erHxwSA1D08Gk5aRvHOlD0ddpW7kvuTyuaMCZQixqCY/edit?usp=sharing  
 The abstract of these paper is given in the doc.(work in progress)
 
+Google Sheets:  
+https://docs.google.com/spreadsheets/d/1sCJXLmaFBAo_yBgtDhg39SRpkko8wmqjAH4VrgpTvdc/edit?usp=sharing  
+Summery,focus & system Implementation is given there.(work in progress)
