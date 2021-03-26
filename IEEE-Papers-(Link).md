@@ -21,5 +21,5 @@
 
 Google Doc link:  
 https://docs.google.com/document/d/1erHxwSA1D08Gk5aRvHOlD0ddpW7kvuTyuaMCZQixqCY/edit?usp=sharing  
-The summery of these paper is given in the doc.(work in progress)
+The abstract of these paper is given in the doc.(work in progress)
 
