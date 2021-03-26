@@ -17,6 +17,8 @@
 * Convert cards into issues.    
 * Statistical Analysis(May 1st-June 1st)  
 * Work on research papers.  
+* Next meeting on time.  
+
   
 
 
