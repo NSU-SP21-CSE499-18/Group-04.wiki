@@ -15,7 +15,11 @@
 
 
 Google Doc link:
-https://docs.google.com/document/d/1dekVhmuA5BW09PouGNYpaxo7pcheC3WkIZNFvlB0T80/edit?usp=sharing
-The summery of these paper is given in the doc.(work in progress)
+https://docs.google.com/document/d/1_o4a2JCPOeZm8M5D0rTUYVYUs-7xGRrzATF8oHPHk-8/edit
+The summary of these paper is given in the doc.(work in progress)
+
+Google Sheets:
+https://docs.google.com/spreadsheets/d/1sCJXLmaFBAo_yBgtDhg39SRpkko8wmqjAH4VrgpTvdc/edit?usp=sharing
+Summery, focus & system Implementation is given there.(work in progress)
 
 
